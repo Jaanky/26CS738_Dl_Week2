@@ -93,13 +93,10 @@ Place the notebook and this README file inside your university roll-number folde
 ```text
 26CS738_Dl_Week2/
 └── submissions/
-    └── YOUR_ROLL_NUMBER/
+    └── CB.SC.P2CSE26021/
         ├── Lab_02.ipynb
         └── README.md
 ```
-
-Replace `YOUR_ROLL_NUMBER` with your actual university roll number.
-
 ## AI Assistance Disclosure
 
 AI assistance was used for learning support, conceptual explanations, implementation guidance, debugging, and improving the interpretation of experimental results.
