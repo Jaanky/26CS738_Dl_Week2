@@ -4,7 +4,7 @@
 
 - **Course:** 26CS738 – Deep Learning
 - **Lab:** Week 2
-- **Institution:** Amrita School of Computing, Coimbatore
+- **Institution:** Amrita School of Computing, Amrita Vishwa Vidyapeetham, Coimbatore
 
 ## Overview
 
